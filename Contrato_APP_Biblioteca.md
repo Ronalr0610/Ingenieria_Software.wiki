@@ -1,3 +1,3 @@
 La aplicación de Biblioteca se oficializo mediante un contrato entre el cliente MEDINA SANCHEZ, JONATHAN DAVID y el desarrollador REINA CASTILLO, RONAL GABRIEL.
 
-[DESCARGA DE CONTRATO](https://github.com/Ronalr0610/Analisis_Alg-biblioteca/issues/1#issue-1351556300)
+[DESCARGA DE CONTRATO](https://github.com/Ronalr0610/Analisis_Alg-biblioteca/files/9428822/Contrato.de.desarrollo.de.biblioteca.Firmado.por.las.dos.partes.pdf)
