@@ -1,0 +1,1 @@
+La aplicación de Biblioteca se oficializo mediante un contrato entre el cliente MEDINA SANCHEZ, JONATHAN DAVID y el desarrollador REINA CASTILLO, RONAL GABRIEL.
