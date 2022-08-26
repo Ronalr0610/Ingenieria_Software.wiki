@@ -2,7 +2,7 @@
 ---------------
 *[Firma Contrato](Contrato_APP_Biblioteca)
 ---------------
-*[Cronograma](Cronograma de Trabajo)
+*[Cronograma](Cronograma_de_Trabajo)
 ---------------
 ## Análisis
 ---------------
