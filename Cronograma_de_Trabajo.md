@@ -1,0 +1,1 @@
+A continuación se adjunta el cronograma de trabajo para el desarrollo de la aplicación de la biblioteca.
