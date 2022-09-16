@@ -1,4 +1,4 @@
-| CODÍGO  | DECSRIPCIÓN |SI APLICABLE|NO APLICABLE|
+| CODÍGO  | DECSRIPCIÓN |REALIZABLE|¿PORQUE?|
 | ------------- | ------------- |------------- | ------------- |
 | RQ001| Un usuario podrá realizar reserva de libros, en los cuales el programador deberá colocar en el sistema una lista de los libros que se encuentren disponibles por lo tanto deberá tener un campo para el tipo de documento y el numero de identificación del usuario, deberá permitir seleccionar el libro al usuario, debe tener un campo de fecha inicial y un campo de fecha final de la reserva. |  |  |
 | RQ002 | El administrador del sistema podrá guardar la lista de libros que están disponibles, la carga de la lista de los libros se realizara por medio de un documento de Excel. El programador deberá colocar un botón de carga masiva y permitirá seleccionar el documento de Excel donde se encuentre la lista de los libros.  | |  |
