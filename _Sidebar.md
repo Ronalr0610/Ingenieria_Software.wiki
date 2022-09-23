@@ -8,7 +8,7 @@
 ---------------
 *[Requerimientos de la Aplicación](Requerimientos)
 ---------------
-*[Listado Casos de Uso](Casos de Uso)
+*[Listado Casos de Uso](Casos_de_Uso)
 ---------------
 ## Diseño
 ---------------
