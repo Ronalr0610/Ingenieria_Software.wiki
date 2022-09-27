@@ -27,4 +27,4 @@
 | Paso | Solución|
 | -----| ---- |
 | 2. Los datos no coinciden| 2.1. No muestra datos  |
-|  | 2.2. Mensaje en pantalla "el nombre de ingresado no coincide"|
+|  | 2.2. Mensaje en pantalla "el nombre ingresado no coincide"|
