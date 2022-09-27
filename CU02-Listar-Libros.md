@@ -1,10 +1,10 @@
-### lITAR
+### Listar nombre de Libros Disponibles
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
 | Autor | Ronal Reina 22/09/2022 |
-| Nombre | Litar Libros disponibles |
+| Nombre | Listar nombre de Libros disponibles |
 | Descripción | El programador realizara un campo de filtro por nombre de libro en la acción de reservar libros para facilitar la búsqueda de libros al usuario, el sistema desplegara un listado de los libros que coincidan con las características que digito el usuario |
 | Datos entrada| Letra Inicial del Nombre del libro que desea buscar |
 | Datos salida| Lista de los nombre que coinciden con ese carácter |
