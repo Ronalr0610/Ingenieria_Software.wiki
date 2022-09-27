@@ -19,7 +19,7 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
+| 2. Hacer click sobre botón "Reservar"| 3. Validar que los datos no estén vacíos  |
 | | 4. Validar que la fecha inicial no sea menor a hoy|
 | | 5. Validar la fecha final sea mayor a la fecha inicial|
 ## Excepciones
