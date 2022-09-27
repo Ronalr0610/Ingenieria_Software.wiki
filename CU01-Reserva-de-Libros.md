@@ -12,7 +12,7 @@
 | Requerimiento  base  |
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos]|
+| Mockup| |
 
 ## Flujo
 
