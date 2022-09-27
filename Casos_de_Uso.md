@@ -1,4 +1,5 @@
 | Código | Nombre Caso de Uso | Prioridad |
 | --- | --- | --- |
-| CU001 | Reserva de Libro | Alta |
-| CU002 | Listar nombre de libros |Alta |
+| [CU01](CU01-crear-cita) | Reserva de Libro | Alta |
+| [CU02](CU02-crear-cita) | Listar nombre de libros |Alta |
+
