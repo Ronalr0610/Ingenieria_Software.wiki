@@ -1,4 +1,4 @@
-### Crear Cita
+### Reserva Libro
 ## Identificación
 
 | Campo| Información|
@@ -20,13 +20,12 @@
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que la fecha de nacimiento menor a hoy|
-| | 5. Validar la fecha de cita sea mayor a hoy|
-| | 6. Validar el tipo de fecha según la edad
+| | 4. Validar que la fecha inicial no sea menor a hoy|
+| | 5. Validar la fecha final sea mayor a la fecha inicial|
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
+| 3. Los datos son vacíos | 3.1. No almaceno información  |
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de crear cita|
+|  | 3.3. Volver a la pantalla de Reserva de Libros|
