@@ -24,5 +24,5 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. La información del archivo no es correcta| 2.1.no cargo la lista de libros |
-|  | 2.2. Mensaje en pantalla "los campos del archivo no son correctos"|
+| 3. La información de la reserva no es correcta| 2.1.no envía la notificación|
+|  | 2.2. Mensaje en pantalla "La reserva no se completo"|
