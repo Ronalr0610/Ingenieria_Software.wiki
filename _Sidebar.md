@@ -12,6 +12,8 @@
 ---------------
 *[Diagramas de casos de uso](diagrama_Casos_de_Uso)
 ---------------
+*[Diagramas relacional](diagrama_relacional)
+---------------
 ## Diseño
 ---------------
 ## Construcción
