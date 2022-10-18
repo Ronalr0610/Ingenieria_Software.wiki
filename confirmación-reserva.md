@@ -5,8 +5,8 @@
 | -----| ---- |
 | Autor | Ronal Reina 22/09/2022 |
 | Nombre | Confirmación reserva |
-| Descripción | Envió de notificaciones por correo para informar al usuario la terminación de la reserva de los libros, El programador deberá validar el tiempo de las reservas en las cuales el sistema detecte la terminación de la reserva y automáticamente con el correo que se encuentre en el nombre de usuario  |
-| Datos entrada| reserva |
+| Descripción | Envió de notificaciones por correo para informar al usuario la confirmación de la reserva de los libros que acabo de realizar, El programador deberá tener en cuenta el correo que ingreso el usuario en la reserva para enviarle la notificación  |
+| Datos entrada| reserva completa |
 | Datos salida| N/A |
 | Actor | usuario |
 | Requerimiento  base  |
