@@ -10,6 +10,8 @@
 ---------------
 *[Listado Casos de Uso](Casos_de_Uso)
 ---------------
+*[Diagramas de casos de uso](diagrama Casos_de_Uso)
+---------------
 ## Diseño
 ---------------
 ## Construcción
