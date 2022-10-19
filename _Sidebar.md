@@ -12,7 +12,7 @@
 ---------------
 *[Diagramas de casos de uso](diagrama_Casos_de_Uso)
 ---------------
-*[Diagrama relacional](diagrama_relacional)
+*[Diagrama Entidad Relación](diagrama_entidad)
 ---------------
 ## Diseño
 ---------------
