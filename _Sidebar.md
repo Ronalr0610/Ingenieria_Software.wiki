@@ -10,11 +10,11 @@
 ---------------
 *[Listado Casos de Uso](Casos_de_Uso)
 ---------------
+## Diseño
+---------------
 *[Diagramas de casos de uso](diagrama_Casos_de_Uso)
 ---------------
 *[Diagrama Entidad Relación](diagrama_entidad)
----------------
-## Diseño
 ---------------
 ## Construcción
 ---------------
