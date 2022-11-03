@@ -13,7 +13,7 @@
 ## Diseño
 ->[Diagramas de casos de uso](diagrama_Casos_de_Uso)
 ---------------
-->[Diagrama Relacional](diagrama_entidad)
+->[Diagrama Entidad Relación](diagrama_entidad)
 ---------------
 ## Construcción
 -------
