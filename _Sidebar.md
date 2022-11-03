@@ -3,23 +3,17 @@
 -------
 [Acta Inicio](Acta_Inicio)
 -------
-[Cronograma](Cronograma)
--------
+*[Cronograma](Cronograma_de_Trabajo)
+---------------
 ## Análisis
--------
-[Lista Requerimientos](Lista_Req)
--------
+---------------https://github.com/Ronalr0610/Analisis_Alg-biblioteca/wiki/_Sidebar/_history
+*[Requerimientos de la Aplicación](Requerimientos)
+---------------
+*[Listado Casos de Uso](Casos_de_Uso)
+---------------
 ## Diseño
--------
-[Diagrama Casos de Uso](Diagrama_Casos)
--------
-[Diagrama](Diagrama1)
--------
-[Diagrama UML](Diagrama2)
--------
-## Construcción
--------
-## pruebas
--------
-## Implementación
--------
+---------------
+*[Diagramas de casos de uso](diagrama_Casos_de_Uso)
+---------------
+*[Diagrama Entidad Relación](diagrama_entidad)
+---------------
