@@ -6,7 +6,7 @@
 ->[Cronograma](Cronograma_de_Trabajo)
 ---------------
 ## Análisis
-->[Requerimientos de la Aplicación](Requerimientos)
+->[Requerimientos](Requerimientos)
 ---------------
 ->[Listado Casos de Uso](Casos_de_Uso)
 ---------------
