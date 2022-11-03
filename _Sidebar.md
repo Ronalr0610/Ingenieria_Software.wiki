@@ -1,7 +1,7 @@
 ## Planeación
 ->[Contrato](https://github.com/Ronalr0610/Analisis_Alg-biblioteca/wiki/Contrato_APP_Biblioteca)
 -------
-->[Acta Inicio](Acta_Inicio)## Planeación
+->[Acta Inicio](Acta_Inicio)
 ->[Contrato](https://github.com/Ronalr0610/Analisis_Alg-biblioteca/wiki/Contrato_APP_Biblioteca)
 -------
 ->[Acta Inicio](Acta_Inicio)
