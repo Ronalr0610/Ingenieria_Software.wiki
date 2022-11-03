@@ -1,1 +1,0 @@
-A continuación podran visualizar las partes del proyecto de una aplicación para la reserva de libros.
