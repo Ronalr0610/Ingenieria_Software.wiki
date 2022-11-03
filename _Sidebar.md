@@ -5,9 +5,6 @@
 -------
 ->[Cronograma](Cronograma_de_Trabajo)
 ---------------
--------
-->[Cronograma](Cronograma_de_Trabajo)
----------------
 ## Análisis
 ->[Requerimientos](Requerimientos)
 ---------------
