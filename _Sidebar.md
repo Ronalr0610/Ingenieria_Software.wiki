@@ -15,3 +15,9 @@
 ---------------
 ->[Diagrama Entidad Relación](diagrama_entidad)
 ---------------
+## Construcción
+-------
+## pruebas
+-------
+## Implementación
+-------
