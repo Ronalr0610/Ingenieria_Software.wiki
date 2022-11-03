@@ -15,6 +15,8 @@
 ---------------
 ->[Diagrama Entidad Relación](diagrama_entidad)
 ---------------
+->[Diagrama de secuencia](diagrama_secuencia)
+---------------
 ## Construcción
 -------
 ## pruebas
