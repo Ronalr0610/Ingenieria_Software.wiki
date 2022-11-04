@@ -9,5 +9,7 @@ reserva de libros para esto debe ingresar los datos del usuario.
 Ronal Gabriel Reina Castillo
 Soy estudiante de Ing. de sistemas de la Universidad Central
 Actualmente me encuentro en noveno semestre.
+
 Repositorio de proyectos de Ingeniería de Software
+
 Contactame: [rreinac@ucentral.edu.co]
