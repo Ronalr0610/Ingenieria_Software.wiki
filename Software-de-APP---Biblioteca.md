@@ -1,5 +1,6 @@
 ## Objeto
-Realizar una aplicación de una biblioteca que tenga como principal caracteristica reserva de libros.
+Realizar una aplicación de una biblioteca que tenga como caracteristicas permitir ingresar datos al usuario para su registro.
+guardar libros y realizar reservas de estos.
 
 ## Descripción del proyecto
 Desarrollo de un software enfocado a una biblioteca en el cual su principal función es permitir a un usuario realizar
